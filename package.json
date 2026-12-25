@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "next": "^15.5.0",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "name": "stoshi-wallet-website",
+  "private": true,
+  "scripts": {
+    "build": "node init && next build",
+    "dev": "node init && next dev",
+    "start": "node init && next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "version": "0.1.0"
+}
