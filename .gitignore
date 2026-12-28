@@ -1,6 +1,8 @@
 node_modules/
 .next/
 out/
+.env
+.env*.local
 !.env.example
 *.log
-config.bat
+.DS_Store
