@@ -1,34 +1,55 @@
-// Stoshi mark: a two-tone green/orange "S" with a leaf accent,
-// matching the reference artwork Jacob supplied (2026-12-28).
-export function StoshiMark({ size = 40 }: { size?: number }) {
+// Stoshi mark & wordmark: uses the exact glossy 3D glass-orb "S" emblem
+// with metallic forest-green STOSHI lettering, leaf accent on "I", and orange pill badge.
+export function StoshiMark({ size = 40, className = "" }: { size?: number; className?: string }) {
+  const src = size > 96 ? "/stoshi-orb.png" : "/stoshi-orb-sm.png";
   return (
-    <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label="Stoshi logo">
-      <defs>
-        <linearGradient id="stoshi-s" x1="0" y1="0" x2="0.35" y2="1">
-          <stop offset="0%" stopColor="#22c55e" />
-          <stop offset="42%" stopColor="#16a34a" />
-          <stop offset="58%" stopColor="#f59e0b" />
-          <stop offset="100%" stopColor="#ea580c" />
-        </linearGradient>
-      </defs>
-      <path
-        d="M72 30c-4-10-15-16-26-14C34 18 26 27 28 38c2 10 11 13 20 16 10 3 18 6 18 15 0 10-9 17-21 16-9-1-16-6-18-14"
-        fill="none"
-        stroke="url(#stoshi-s)"
-        strokeWidth="13.5"
-        strokeLinecap="round"
+    <span
+      className={`stoshi-orb-wrap${className ? ` ${className}` : ""}`}
+      style={{ width: size, height: size }}
+      aria-hidden={size < 64 ? undefined : true}
+    >
+      <img
+        src={src}
+        alt="Stoshi logo"
+        width={size}
+        height={size}
+        className="stoshi-orb-img"
+        decoding="async"
       />
-      <path d="M74 8c6-4 13-4 18-3-1 6-4 12-10 15-5 2-11 1-14-2 1-4 3-8 6-10z" fill="#16a34a" />
-      <path d="M76 17c4-4 8-7 13-9" fill="none" stroke="#dcfce7" strokeWidth="2.4" strokeLinecap="round" />
-    </svg>
+    </span>
   );
 }
 
 export default function Logo() {
   return (
     <a className="logo" href="/" aria-label="Stoshi Wallet home">
-      <StoshiMark size={42} />
-      <span className="logo-word">STOSHI</span>
+      <StoshiMark size={40} />
+      <span className="logo-word">
+        STOSH
+        <span className="logo-i">
+          I
+          <svg className="logo-leaf" viewBox="0 0 28 22" aria-hidden="true">
+            <defs>
+              <linearGradient id="stoshi-leaf-g" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#126e05" />
+                <stop offset="52%" stopColor="#35a90e" />
+                <stop offset="100%" stopColor="#8ce627" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M3 19C3 10 10 3 25 2c-1 11-7 17-16 17-2 0-4-.4-6-0z"
+              fill="url(#stoshi-leaf-g)"
+            />
+            <path
+              d="M5 17C10 12 16 7 22 4"
+              fill="none"
+              stroke="rgba(255,255,255,0.72)"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
+          </svg>
+        </span>
+      </span>
       <span className="logo-pill">WALLET</span>
     </a>
   );
