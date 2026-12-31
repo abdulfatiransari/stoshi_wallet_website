@@ -1866,3 +1866,6 @@ footer small { color: var(--muted); font-size: 0.85rem; }
 @media (max-width: 360px) {
   .logo-pill { display: none; }
 }
+
+.stoshi-pay-logo-img{display:block;height:46px;width:auto;max-width:210px;object-fit:contain}
+@media(max-width:640px){.stoshi-pay-logo-img{height:38px;max-width:170px}}
