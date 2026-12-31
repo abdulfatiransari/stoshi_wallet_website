@@ -2,7 +2,6 @@ import OfflineExplainer from "./OfflineExplainer";
 import Header from "./Header";
 import Footer from "./Footer";
 import StoreButtons from "./StoreButtons";
-import { StoshiMark } from "./Logo";
 import { fetchMarket, fmtPrice } from "@/lib/market";
 
 const PILLARS = [
@@ -334,14 +333,11 @@ export default async function Home() {
       </section>
 
       <section className="section cta-band">
-        <div className="cta-orb">
-          <StoshiMark size={92} />
-        </div>
         <h2>
           Take Your Keys <span>Anywhere</span>
         </h2>
         <p className="sub">
-          Stoshi Wallet is in final testing. Google Play and App Store listings
+          Stoshi Pay is in final testing. Google Play and App Store listings
           will be linked here at launch.
         </p>
         <StoreButtons variant="band" />
