@@ -2,7 +2,7 @@ import OfflineExplainer from "./OfflineExplainer";
 import Header from "./Header";
 import Footer from "./Footer";
 import StoreButtons from "./StoreButtons";
-import { StoshiMark } from "./Logo";
+import { HeroCoin, StoshiMark } from "./Logo";
 import { fetchMarket, fmtPrice } from "@/lib/market";
 
 const PILLARS = [
@@ -197,7 +197,7 @@ export default async function Home() {
               <div className="orb-ambient" />
               <div className="orb-halo-ring" />
               <div className="orb-hero">
-                <StoshiMark size={380} />
+                <HeroCoin />
               </div>
               <div className="pedestal">
                 <div className="pedestal-top">
