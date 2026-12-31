@@ -950,10 +950,6 @@ h2 {
     radial-gradient(46rem 14rem at 50% 100%, rgba(244, 124, 8, 0.42), transparent 68%),
     linear-gradient(180deg, #0d5106 0%, #073303 68%, #052202 100%);
 }
-.cta-orb {
-  filter: drop-shadow(0 0 28px rgba(255, 198, 108, 0.42));
-  margin-bottom: 0.5rem;
-}
 .cta-band h2 { color: #fff; }
 .cta-band h2 span {
   background: linear-gradient(180deg, #ffc468 0%, #ff8b14 100%);

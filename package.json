@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "prebuild": "node scripts/check-clean.mjs",
-    "build": "next build",
-    "dev": "next dev",
-    "start": "next start",
+    "build": "node init && next build",
+    "dev": "node init && next dev",
+    "start": "node init && next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
