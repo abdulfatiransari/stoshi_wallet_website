@@ -2,7 +2,7 @@ import OfflineExplainer from "./OfflineExplainer";
 import Header from "./Header";
 import Footer from "./Footer";
 import StoreButtons from "./StoreButtons";
-import { HeroCoin, StoshiMark } from "./Logo";
+import { StoshiMark } from "./Logo";
 import { fetchMarket, fmtPrice } from "@/lib/market";
 
 const PILLARS = [
@@ -189,23 +189,6 @@ export default async function Home() {
                 </span>
                 Watch How Offline Works
               </a>
-            </div>
-          </div>
-
-          <div className="hero-visual" aria-hidden="true">
-            <div className="orb-stage">
-              <div className="orb-ambient" />
-              <div className="orb-halo-ring" />
-              <div className="orb-hero">
-                <HeroCoin />
-              </div>
-              <div className="pedestal">
-                <div className="pedestal-top">
-                  <span className="pedestal-caustic" />
-                </div>
-                <div className="pedestal-body" />
-                <div className="pedestal-shadow" />
-              </div>
             </div>
           </div>
         </div>

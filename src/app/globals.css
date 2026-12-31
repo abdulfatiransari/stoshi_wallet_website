@@ -400,13 +400,16 @@ a { color: inherit; text-decoration: none; }
 .hero-inner {
   position: relative;
   z-index: 2;
-  max-width: 80rem;
+  max-width: 54rem;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.06fr 0.94fr;
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: clamp(2rem, 4vw, 3.5rem);
+  text-align: center;
 }
+.hero .lead { margin-inline: auto; }
+.hero-eyebrow { justify-content: center; }
+.hero-downloads { justify-items: center; }
 
 .hero-eyebrow {
   display: inline-flex;
@@ -467,125 +470,6 @@ h1 .orange {
   gap: 0.95rem;
   flex-wrap: wrap;
   margin-top: 2rem;
-}
-
-/* Hero Right: 3D Glass Orb on Brushed Champagne-Silver Pedestal */
-.hero-visual {
-  display: grid;
-  place-items: center;
-  position: relative;
-}
-.orb-stage {
-  position: relative;
-  display: grid;
-  justify-items: center;
-  width: min(440px, 88vw);
-  padding-top: 0.5rem;
-}
-.orb-ambient {
-  position: absolute;
-  inset: -14% -16% 6% -16%;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 28% 58%, rgba(255, 166, 48, 0.36), transparent 52%),
-    radial-gradient(circle at 74% 36%, rgba(88, 204, 34, 0.24), transparent 54%),
-    radial-gradient(circle at 50% 82%, rgba(255, 198, 112, 0.52), transparent 50%);
-  filter: blur(28px);
-  pointer-events: none;
-}
-.orb-halo-ring {
-  position: absolute;
-  width: 98%;
-  aspect-ratio: 1;
-  top: 0;
-  border-radius: 50%;
-  background: conic-gradient(from 215deg, rgba(255, 180, 74, 0.35), rgba(255, 255, 255, 0.9), rgba(92, 206, 36, 0.28), rgba(255, 255, 255, 0.75), rgba(255, 180, 74, 0.35));
-  padding: 2px;
-  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
-  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
-  opacity: 0.72;
-  pointer-events: none;
-  transform: scale(1.045);
-}
-.orb-hero {
-  position: relative;
-  z-index: 3;
-  width: min(380px, 76vw);
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  filter:
-    drop-shadow(0 28px 34px rgba(138, 86, 22, 0.24))
-    drop-shadow(0 12px 18px rgba(18, 66, 8, 0.14));
-  animation: orb-float 6s ease-in-out infinite;
-}
-.orb-hero .stoshi-orb-wrap {
-  width: 100% !important;
-  height: 100% !important;
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
-    0 0 42px rgba(255, 198, 108, 0.34);
-}
-@keyframes orb-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
-}
-
-.pedestal {
-  position: relative;
-  width: min(410px, 82vw);
-  height: 62px;
-  margin-top: -18px;
-  z-index: 2;
-}
-.pedestal-top {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  height: 40px;
-  border-radius: 50%;
-  background:
-    radial-gradient(62% 58% at 50% 42%, #fffaf0 0%, #efe9df 56%, #d9d1c4 100%);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow:
-    inset 0 2px 6px rgba(255, 255, 255, 1),
-    inset 0 -4px 10px rgba(154, 134, 108, 0.26);
-  overflow: hidden;
-}
-.pedestal-caustic {
-  position: absolute;
-  left: 16%;
-  right: 16%;
-  top: 10%;
-  bottom: 18%;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at 50% 50%, rgba(255, 190, 82, 0.72), rgba(255, 152, 28, 0.26) 52%, transparent 76%);
-  filter: blur(5px);
-}
-.pedestal-body {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 20px;
-  height: 36px;
-  border-radius: 0 0 50% 50% / 0 0 100% 100%;
-  background: linear-gradient(90deg, #bdb3a3 0%, #eae4da 18%, #fdfaf5 40%, #cfc6b8 62%, #f4efe7 82%, #b5ab9b 100%);
-  box-shadow:
-    inset 0 -2px 5px rgba(84, 72, 56, 0.25),
-    0 2px 0 rgba(255, 255, 255, 0.6);
-  z-index: 1;
-}
-.pedestal-shadow {
-  position: absolute;
-  left: 5%;
-  right: 5%;
-  bottom: -10px;
-  height: 26px;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at center, rgba(64, 48, 28, 0.28), rgba(64, 48, 28, 0.08) 54%, transparent 74%);
-  filter: blur(6px);
-  z-index: 0;
 }
 
 /* 5-Column Frosted-Glass Pillar Strip (matches mockup footer bar under hero) */
@@ -1839,7 +1723,6 @@ footer small { color: var(--muted); font-size: 0.85rem; }
   .cta-row { justify-content: center; }
   .hero-downloads { justify-items: center; }
   .store-row { justify-content: center; }
-  .orb-stage { margin-top: 0.8rem; }
   .pillars { grid-template-columns: repeat(2, 1fr); }
   .pillar + .pillar { border-left: none; }
   .explainer { grid-template-columns: 1fr; }
